@@ -1,0 +1,10 @@
+name: ara3641
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Deserts & Dunes Scale & Distance Calculator — converts map measurements for desert crossings: real distance and area from the scale you type in (ARA 3641, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3641:
+    main: src/main.cr
