@@ -1,0 +1,33 @@
+{
+ "n": 3641,
+ "name": "Deserts & Dunes Scale & Distance Calculator",
+ "function": "converts map measurements for desert crossings: real distance and area from the scale you type in",
+ "palette": "#fbbf24",
+ "layout": "pilltop",
+ "port": 36410,
+ "defaults": [
+  8.0,
+  100000.0,
+  40.0,
+  1.0
+ ],
+ "result": [
+  8.0,
+  1000.0,
+  40.0,
+  40.0
+ ],
+ "inputs": [
+  "Map distance (cm)",
+  "Scale denominator (1:x, enter x)",
+  "Map area (cm2)",
+  "Sheets"
+ ],
+ "outputs": [
+  "Real distance (km)",
+  "Meters per map cm",
+  "Real area (km2)",
+  "Total area, all sheets (km2)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M8 88 #fbbf2438 48 74 44 112 78 L112 104 H8Z\" fill=\"#fbbf24\"/><path d=\"M22 84 #fbbf2448 56 76 54 100 76\" fill=\"none\" stroke=\"#0b0f14\" stroke-width=\"5\" opacity=\".45\"/><circle cx=\"92\" cy=\"26\" r=\"12\" fill=\"#fbbf24\" opacity=\".75\"/></svg>"
+}
